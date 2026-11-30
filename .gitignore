@@ -1,0 +1,12 @@
+# Rust build output
+target/
+
+# Windows executable
+*.exe
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
